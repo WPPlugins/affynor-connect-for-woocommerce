@@ -1,0 +1,32 @@
+# Copyright (C) 2026 AFFYNOR
+# This file is distributed under the same license as the Affynor Connect for WooCommerce package.
+msgid ""
+msgstr ""
+"Project-Id-Version: Affynor Connect for WooCommerce 0.1.5\n"
+"Report-Msgid-Bugs-To: https://affynor.com/support\n"
+"POT-Creation-Date: 2026-09-21 10:00+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language-Team: \n"
+"X-Generator: Affynor\n"
+
+#: affynor-connect.php
+msgid "Settings"
+msgstr ""
+
+#: affynor-connect.php
+msgid "WooCommerce is not active. Activate WooCommerce before connecting this store."
+msgstr ""
+
+#: affynor-connect.php
+msgid "Store connected: read-only key secured and four webhooks registered."
+msgstr ""
+
+#: affynor-connect.php
+msgid "Pixel settings saved."
+msgstr ""
+
+#: affynor-connect.php
+msgid "New installation token generated. Links made with the previous token no longer work."
+msgstr ""
